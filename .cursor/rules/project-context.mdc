@@ -1,0 +1,12 @@
+---
+description: Project context and current architecture
+alwaysApply: true
+---
+
+# Project Context
+
+- This repository contains the frontend application.
+- Frontend stack: Vite, React 19, TypeScript, TailwindCSS (utility classes only).
+- Styling entrypoint is `src/index.pcss` with Tailwind directives.
+- Router is based on `react-router-dom` with route definitions in `src/routes/router.tsx`.
+- Current home route `/` renders a basic "hello world" page.

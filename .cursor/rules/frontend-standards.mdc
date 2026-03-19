@@ -1,0 +1,17 @@
+---
+description: Frontend standards for React, TypeScript and Tailwind
+alwaysApply: true
+---
+
+# Frontend Implementation Standards
+
+- Stack: React + TypeScript + Tailwind utility classes.
+- Use functional components and typed props/interfaces.
+- Keep components small; extract shared UI in `src/components/base` and `src/components/common`.
+- Pages live in `src/pages`, routing in `src/routes`, layouts in `src/layouts`.
+- Keep reusable logic in `src/hooks`, API clients in `src/services`, helpers in `src/utils`, shared types in `src/types`.
+- Prefer named exports for reusable modules; default export only for route-level components when needed.
+- Avoid CSS modules and avoid custom CSS unless strictly necessary; prefer Tailwind classes.
+- No dead code: remove unused imports, vars and components.
+- Add basic loading/error/empty states for async UI.
+- New features should include at least a basic smoke test plan in the PR/task notes.
