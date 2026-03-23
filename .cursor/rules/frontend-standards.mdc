@@ -12,6 +12,7 @@ alwaysApply: true
 - Keep reusable logic in `src/hooks`, API clients in `src/services`, helpers in `src/utils`, shared types in `src/types`.
 - Prefer named exports for reusable modules; default export only for route-level components when needed.
 - Avoid CSS modules and avoid custom CSS unless strictly necessary; prefer Tailwind classes.
+- Couleurs de boutons partagées (voir `tailwind.config.js`) : `bg-button-primary`, `hover:bg-button-primary-hover`, `text-button-primary-foreground` ; pour annulation / secondaire : `border-button-secondary-border`, `text-button-secondary-foreground`, `hover:bg-button-secondary-hover`.
 - No dead code: remove unused imports, vars and components.
 - Add basic loading/error/empty states for async UI.
 - New features should include at least a basic smoke test plan in the PR/task notes.
