@@ -1,5 +1,5 @@
 import { useEffect, type ReactNode } from 'react'
-import { Button } from '@components/base/Button'
+import { Button } from '@components/base'
 
 type ModalProps = {
   isOpen: boolean
@@ -59,7 +59,7 @@ export function Modal({
           <h2 className="text-lg font-semibold text-slate-900">{title}</h2>
         </div>
 
-        <div className="max-h-[min(60vh,28rem)] overflow-y-auto px-6 py-4 text-sm text-slate-700">
+        <div className="min-h-[6rem] max-h-[min(60vh,28rem)] overflow-y-auto px-6 pt-6 pb-4 text-sm text-slate-700">
           {children}
         </div>
 
